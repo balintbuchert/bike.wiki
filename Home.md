@@ -3,7 +3,7 @@ Welcome to the bike wiki!
 
 ESP 32 E-Paper display pinout
 
-/* ESP32
+ESP32
     eink Display    ESP32
     Busy        IO04
     reset       IO16
@@ -13,4 +13,3 @@ ESP 32 E-Paper display pinout
     DIN         IO23
     GND         GND
     3.3V        3.3V
- */
